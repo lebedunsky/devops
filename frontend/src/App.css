@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #334155
+  );
+  min-height: 100vh;
+  color: white;
+}
+
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 35px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.login_form,
+.student_form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login_input,
+.student_input {
+  width: 100%;
+  height: 50px;
+  border-radius: 14px;
+  padding: 0 15px;
+  border: 1px solid transparent;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.login_input::placeholder,
+.student_input::placeholder {
+  color: #cbd5e1;
+}
+
+.login_input:focus,
+.student_input:focus {
+  border-color: #38bdf8;
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+button {
+  width: 100%;
+  height: 50px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    #38bdf8,
+    #2563eb
+  );
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.logout_btn {
+  background: linear-gradient(
+    135deg,
+    #ef4444,
+    #dc2626
+  );
+  margin-bottom: 20px;
+}
+
+.students {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.student_item {
+  padding: 14px 18px;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: 0.2s ease;
+}
+
+.student_item:hover {
+  background-color: rgba(255, 255, 255, 0.13);
+  transform: scale(1.02);
+}
+
+.empty_text {
+  margin-top: 20px;
+  text-align: center;
+  color: #cbd5e1;
+}
+
+.student_item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete_btn {
+  width: 90px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  font-size: 14px;
+}
